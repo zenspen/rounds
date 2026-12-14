@@ -1,0 +1,12 @@
+{
+ "decks": [
+  {
+   "title": "Adrenal & HPA Axis — Starter",
+   "deckName": "Library::Endocrine::Adrenal & HPA Axis",
+   "file": "starter-adrenal.json",
+   "license": "CC BY 4.0",
+   "count": 32,
+   "description": "Starter deck to try the app: HPA axis, adrenal insufficiency, Cushing, aldosterone, pheochromocytoma, CAH."
+  }
+ ]
+}

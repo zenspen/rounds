@@ -1,0 +1,279 @@
+{
+ "title": "Adrenal & HPA Axis — Starter",
+ "source": "Written for Rounds from standard physiology and pathology teaching. Verify against your course materials.",
+ "license": "CC BY 4.0",
+ "notes": [
+  {
+   "text": "The hypothalamic–pituitary–adrenal (HPA) axis runs in the order {{c1::CRH → ACTH → cortisol}}.",
+   "extra": "CRH (corticotropin-releasing hormone) from the hypothalamus drives ACTH (adrenocorticotropic hormone) from the anterior pituitary, which drives cortisol from the zona fasciculata.",
+   "tags": [
+    "Endo_Starter",
+    "LO1",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "Cortisol exerts {{c1::negative}} feedback on both the {{c2::hypothalamus and anterior pituitary}}.",
+   "extra": "Removing cortisol removes the brake, so CRH and ACTH rise — the basis of every adrenal 'where is the lesion' question.",
+   "tags": [
+    "Endo_Starter",
+    "LO1"
+   ]
+  },
+  {
+   "text": "From outside in, the adrenal cortex layers are the zona {{c1::glomerulosa, fasciculata, and reticularis}}.",
+   "extra": "Mnemonic: <b>GFR</b> — and they make <b>salt, sugar, sex</b> (aldosterone, cortisol, androgens) in the same order.",
+   "tags": [
+    "Endo_Starter",
+    "LO1",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "The zona glomerulosa makes {{c1::aldosterone}}, the zona fasciculata makes {{c2::cortisol}}, and the zona reticularis makes {{c3::androgens (DHEA)}}.",
+   "extra": "Same order as GFR → salt, sugar, sex.",
+   "tags": [
+    "Endo_Starter",
+    "LO1"
+   ]
+  },
+  {
+   "text": "Aldosterone secretion is controlled mainly by {{c1::angiotensin II and serum potassium}}, with ACTH playing only a minor role.",
+   "extra": "This is why aldosterone is preserved when only ACTH is lost (secondary adrenal insufficiency).",
+   "tags": [
+    "Endo_Starter",
+    "LO1",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "The adrenal medulla derives from {{c1::neural crest}} cells and secretes mostly {{c2::epinephrine}}.",
+   "extra": "Chromaffin cells act like modified postganglionic sympathetic neurons.",
+   "tags": [
+    "Endo_Starter",
+    "LO1"
+   ]
+  },
+  {
+   "text": "The enzyme {{c1::PNMT (phenylethanolamine N-methyltransferase)}} converts norepinephrine to epinephrine and is induced by {{c2::cortisol}}.",
+   "extra": "Cortisol from the cortex drains through the medulla, which is why the medulla can make epinephrine.",
+   "tags": [
+    "Endo_Starter",
+    "LO1"
+   ]
+  },
+  {
+   "text": "Cortisol raises blood glucose mainly by stimulating gluco{{c1::neogenesis}}.",
+   "extra": "Cortisol is a stress hormone: it mobilizes fuel (amino acids from muscle, glycerol from fat) to make new glucose in the liver.",
+   "tags": [
+    "Endo_Starter",
+    "LO2"
+   ]
+  },
+  {
+   "text": "Cortisol {{c1::upregulates}} α1 receptors on arterioles, increasing their sensitivity to catecholamines.",
+   "extra": "This permissive effect is why cortisol deficiency can cause refractory hypotension.",
+   "tags": [
+    "Endo_Starter",
+    "LO2"
+   ]
+  },
+  {
+   "text": "Circulating cortisol is bound mainly to {{c1::corticosteroid-binding globulin (transcortin)}}.",
+   "extra": "Only the free fraction is active; estrogen raises binding globulin and total (not free) cortisol.",
+   "tags": [
+    "Endo_Starter",
+    "LO2"
+   ]
+  },
+  {
+   "text": "Cortisol secretion follows a diurnal rhythm that peaks in the {{c1::early morning}}.",
+   "extra": "This is why late-night salivary cortisol is a useful Cushing screen: it should be at its lowest then.",
+   "tags": [
+    "Endo_Starter",
+    "LO2"
+   ]
+  },
+  {
+   "text": "In {{c1::primary adrenal insufficiency (Addison disease)}}, ACTH is {{c2::increased}}.",
+   "extra": "The adrenal fails, cortisol falls, negative feedback is lost, so ACTH rises.",
+   "tags": [
+    "Endo_Starter",
+    "LO3",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "Primary adrenal insufficiency causes {{c1::hyperpigmentation}} because ACTH and MSH are both cleaved from {{c2::POMC (pro-opiomelanocortin)}}.",
+   "extra": "High ACTH means high POMC processing → more MSH (melanocyte-stimulating hormone). Secondary insufficiency has low ACTH, so no hyperpigmentation.",
+   "tags": [
+    "Endo_Starter",
+    "LO3",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "Primary adrenal insufficiency causes {{c1::hypo}}natremia and {{c1::hyper}}kalemia from loss of aldosterone.",
+   "extra": "Aldosterone normally reabsorbs Na⁺ and secretes K⁺ in the collecting duct; without it both go the wrong way.",
+   "tags": [
+    "Endo_Starter",
+    "LO3",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "Secondary adrenal insufficiency spares {{c1::aldosterone}} because it is regulated by the renin–angiotensin system.",
+   "extra": "Loss of ACTH only hits the cortisol and androgen zones, so potassium stays normal.",
+   "tags": [
+    "Endo_Starter",
+    "LO3"
+   ]
+  },
+  {
+   "text": "In developed countries, the most common cause of primary adrenal insufficiency is {{c1::autoimmune adrenalitis}}.",
+   "extra": "Tuberculosis is a leading cause worldwide.",
+   "tags": [
+    "Endo_Starter",
+    "LO3"
+   ]
+  },
+  {
+   "text": "The most common cause of adrenal insufficiency overall is {{c1::abrupt withdrawal of chronic glucocorticoid therapy}}.",
+   "extra": "Long-term steroids suppress CRH and ACTH; stopping suddenly leaves an atrophied adrenal unable to respond.",
+   "tags": [
+    "Endo_Starter",
+    "LO3",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "{{c1::Waterhouse–Friderichsen syndrome}} is acute bilateral adrenal hemorrhage, classically during {{c2::Neisseria meningitidis}} sepsis.",
+   "extra": "Presents with shock and purpura; treat with antibiotics plus stress-dose steroids.",
+   "tags": [
+    "Endo_Starter",
+    "LO3"
+   ]
+  },
+  {
+   "text": "Treatment of primary adrenal insufficiency replaces both {{c1::glucocorticoid (hydrocortisone) and mineralocorticoid (fludrocortisone)}}.",
+   "extra": "Both zones are lost in primary disease; secondary usually needs glucocorticoid only.",
+   "tags": [
+    "Endo_Starter",
+    "LO3"
+   ]
+  },
+  {
+   "text": "The most common cause of Cushing syndrome overall is {{c1::exogenous glucocorticoids}}.",
+   "extra": "Always ask about steroid use (including inhaled and injected) before chasing a tumor.",
+   "tags": [
+    "Endo_Starter",
+    "LO4",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "{{c1::Cushing disease}} specifically means an {{c2::ACTH-secreting pituitary adenoma}}.",
+   "extra": "Cushing <i>syndrome</i> is the clinical picture from any cause; Cushing <i>disease</i> is the pituitary cause.",
+   "tags": [
+    "Endo_Starter",
+    "LO4",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "Screening for Cushing syndrome uses {{c1::24-hour urine free cortisol, late-night salivary cortisol, or a low-dose dexamethasone suppression test}}.",
+   "extra": "Each tests a different failure: too much total cortisol, loss of the diurnal trough, or loss of feedback suppression.",
+   "tags": [
+    "Endo_Starter",
+    "LO4"
+   ]
+  },
+  {
+   "text": "High cortisol with {{c1::low}} ACTH points to an {{c2::adrenal or exogenous}} source.",
+   "extra": "An autonomous source shuts off pituitary ACTH through negative feedback.",
+   "tags": [
+    "Endo_Starter",
+    "LO4",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "High-dose dexamethasone suppresses cortisol in {{c1::Cushing disease (pituitary adenoma)}} but not in {{c1::ectopic ACTH or an adrenal tumor}}.",
+   "extra": "A pituitary adenoma still partly obeys feedback at high doses; ectopic and adrenal sources ignore it.",
+   "tags": [
+    "Endo_Starter",
+    "LO4",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "The classic source of ectopic ACTH is {{c1::small cell lung cancer}}.",
+   "extra": "Neuroendocrine tumor cells secrete ACTH outside pituitary control, so dexamethasone does not suppress it.",
+   "tags": [
+    "Endo_Starter",
+    "LO4"
+   ]
+  },
+  {
+   "text": "{{c1::Primary hyperaldosteronism (Conn syndrome)}} causes hypertension with {{c2::hypo}}kalemia and metabolic {{c2::alkalosis}}.",
+   "extra": "Excess aldosterone retains Na⁺ and wastes K⁺ and H⁺.",
+   "tags": [
+    "Endo_Starter",
+    "LO5",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "Renin is {{c1::low}} in primary hyperaldosteronism but {{c1::high}} in secondary hyperaldosteronism.",
+   "extra": "Primary: the adrenal acts on its own and suppresses renin. Secondary: renin drives it (e.g., renal artery stenosis).",
+   "tags": [
+    "Endo_Starter",
+    "LO5",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "The classic pheochromocytoma triad is episodic {{c1::headache, sweating, and tachycardia}}.",
+   "extra": "Paroxysms come from bursts of catecholamine release by the tumor.",
+   "tags": [
+    "Endo_Starter",
+    "LO5"
+   ]
+  },
+  {
+   "text": "Pheochromocytoma is diagnosed by measuring plasma free or urine {{c1::metanephrines}}.",
+   "extra": "Metanephrines are the stable breakdown products of epinephrine and norepinephrine.",
+   "tags": [
+    "Endo_Starter",
+    "LO5"
+   ]
+  },
+  {
+   "text": "Before pheochromocytoma surgery, give {{c1::α-blockade first, then β-blockade}}.",
+   "extra": "β-blocking first leaves α-receptors unopposed and can trigger a hypertensive crisis. Phenoxybenzamine is the classic α-blocker.",
+   "tags": [
+    "Endo_Starter",
+    "LO5",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "Congenital adrenal hyperplasia is most often caused by {{c1::21-hydroxylase}} deficiency, marked by elevated {{c2::17-hydroxyprogesterone}}.",
+   "extra": "The block backs substrate up into the androgen pathway, and the precursor just before the block accumulates.",
+   "tags": [
+    "Endo_Starter",
+    "LO6",
+    "HighYield"
+   ]
+  },
+  {
+   "text": "In congenital adrenal hyperplasia, {{c1::low}} blood pressure suggests {{c2::21-hydroxylase}} deficiency, while {{c1::high}} blood pressure suggests {{c2::11β-hydroxylase or 17α-hydroxylase}} deficiency.",
+   "extra": "21-OH blocks mineralocorticoids (salt wasting). 11β and 17α build up 11-deoxycorticosterone, a weak mineralocorticoid, causing hypertension.",
+   "tags": [
+    "Endo_Starter",
+    "LO6",
+    "HighYield"
+   ]
+  }
+ ]
+}
